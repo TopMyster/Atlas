@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "Find on Page",
+  "name": "Atlas",
   "version": "1.0",
   "description": "An implementation of 'Ask on Page' from Arc Browser",
   "permissions": [
